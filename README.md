@@ -119,7 +119,6 @@ Expo, PostgreSQL, pgvector, Redis, LiveKit, Docker, Ollama.
 ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
 ![Artifactory](https://img.shields.io/badge/Artifactory-40BE46?style=for-the-badge&logo=jfrog&logoColor=white)
-![Buildah](https://img.shields.io/badge/Buildah-892CA0?style=for-the-badge&logo=buildah&logoColor=white)
 
 ### ☁️ Cloud & Observability
 
